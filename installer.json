@@ -1,9 +1,12 @@
 {
   "App": {
     "name": "alfra",
-    "version": "1.0.11"
+    "version": "1.0.16"
   },
   "documents": {
+    "Builder:Page Builder": {
+      "__app__": "loopar"
+    },
     "Entity:Module": {
       "__app__": "loopar"
     },
@@ -11,23 +14,28 @@
       "__app__": "loopar"
     },
     "App:alfra": {
-      "has_website": 1,
       "name": "alfra",
       "description": "Alfredo Ramirez — full-stack developer",
-      "version": "1.0.11",
+      "version": "1.0.16",
       "autor": "alfredrz2012@icloud.com",
       "icon": "SquareTerminal",
-      "gap": "",
-      "col_padding": "p-8",
+      "is_template": 0,
+      "requires": "",
       "logo": "[{\"name\":\"alfra-logo-light.svg\",\"type\":\"image\",\"src\":\"/assets/public/alfra-logo-light.svg\"}]",
       "logo_dark": "[{\"name\":\"alfra-logo-dark.svg\",\"type\":\"image\",\"src\":\"/assets/public/alfra-logo-dark.svg\"}]",
       "logo_mini": "[{\"name\":\"alfra-mark.svg\",\"type\":\"image\",\"src\":\"/assets/public/alfra-mark.svg\"}]",
       "logo_mini_dark": "[{\"name\":\"alfra-mark.svg\",\"type\":\"image\",\"src\":\"/assets/public/alfra-mark.svg\"}]",
       "favicon": "[{\"name\":\"alfra-favicon.svg\",\"type\":\"image\",\"src\":\"/assets/public/alfra-favicon.svg\"}]",
+      "info": "",
+      "has_website": 1,
       "logo_width": 2,
       "logo_height": "36",
+      "default_language": "en",
+      "languages": "es",
+      "gap": "",
+      "col_padding": "p-8",
       "has_footer": 1,
-      "footer": "<div style=\"display: flex; flex-wrap: wrap; justify-content: space-between; padding: 40px 20px; gap: 30px;\">\n  <div style=\"flex: 1; min-width: 260px;\">\n\n    ### alfra.dev\n\n    Personal site of Alfredo Ramirez Diaz — full-stack developer and creator of [Loopar](https://loopar.build).\n\n    ✉️ [hello@alfra.dev](mailto:hello@alfra.dev)\n  </div>\n\n  <div style=\"flex: 1; min-width: 200px;\">\n\n    ### Projects\n\n    * [Loopar](https://loopar.build)\n    * [Ren POS](https://github.com/alphabitech/renpos)\n    * [All projects](/projects)\n  </div>\n\n  <div style=\"flex: 1; min-width: 200px;\">\n\n    ### Elsewhere\n\n    * [GitHub](https://github.com/alfradev)\n    * [X / Twitter](https://x.com/alfradev)\n    * [LinkedIn](https://www.linkedin.com/in/alfradev)\n    * [YouTube](https://www.youtube.com/@alfradev)\n  </div>\n</div>",
+      "footer": "<div style=\"display: flex; flex-wrap: wrap; justify-content: space-between; padding: 40px 20px; gap: 30px;\">\r\n  <div style=\"flex: 1; min-width: 260px;\">\r\n\r\n    ### alfra.dev\r\n\r\n    Personal site of Alfredo Ramirez Diaz — full-stack developer and creator of [Loopar](https://loopar.build).\r\n\r\n    ✉️ [hello@alfra.dev](mailto:hello@alfra.dev)\r\n  </div>\r\n\r\n  <div style=\"flex: 1; min-width: 200px;\">\r\n\r\n    ### Projects\r\n\r\n    * [Loopar](https://loopar.build)\r\n    * [Ren POS](https://github.com/alphabitech/renpos)\r\n    * [All projects](/projects)\r\n  </div>\r\n\r\n  <div style=\"flex: 1; min-width: 200px;\">\r\n\r\n    ### Elsewhere\r\n\r\n    * [GitHub](https://github.com/alfradev)\r\n    * [X / Twitter](https://x.com/alfradev)\r\n    * [LinkedIn](https://www.linkedin.com/in/alfradev)\r\n    * [YouTube](https://www.youtube.com/@alfradev)\r\n  </div>\r\n</div>",
       "has_copyright": 1,
       "copyright": "<div style=\"text-align: center; padding: 20px; border-top: 1px solid rgba(128,128,128,0.3); font-size: 0.9em;\">\r\n  © 2026 **Alfredo Ramirez Diaz** · Built with [Loopar](https://loopar.build)\r\n</div>",
       "fixed": 1,
@@ -39,72 +47,83 @@
       "menu_items": [
         {
           "parent_document": "App",
-          "name": "Sfdh11ic58kjnpx",
+          "name": "FJTHkjebi4pld5A",
           "page": "Alfra Home",
           "link": "Home",
           "parent_menu": null,
           "document_parent_name": null,
-          "router_only": 0
+          "router_only": 0,
+          "__position__": 0
         },
         {
           "parent_document": "App",
-          "name": "B8V77qsdymuK1ID",
+          "name": "QL2R5idWjCZH2MN",
           "page": "Alfra Projects",
           "link": "Projects",
           "parent_menu": null,
           "document_parent_name": null,
-          "router_only": 0
+          "router_only": 0,
+          "__position__": 1
         },
         {
           "parent_document": "App",
-          "name": "h7ab9lM9E59XUVK",
+          "name": "Quj2o047d7715ie",
           "page": "Alfra Blog",
           "link": "Blog",
           "parent_menu": null,
           "document_parent_name": null,
-          "router_only": 0
+          "router_only": 0,
+          "__position__": 2
         },
         {
           "parent_document": "App",
-          "name": "wU9GPT2I49Zsykw",
+          "name": "hOJX5Ar0oi3B7xL",
           "page": "Alfra About",
           "link": "About",
           "parent_menu": null,
           "document_parent_name": null,
-          "router_only": 0
+          "router_only": 0,
+          "__position__": 3
         },
         {
           "parent_document": "App",
-          "name": "yx6cV28o3I29jUa",
+          "name": "JyXepbmHfO28i5t",
           "page": "Alfra Contact",
           "link": "Contact",
           "parent_menu": null,
           "document_parent_name": null,
-          "router_only": 0
+          "router_only": 0,
+          "__position__": 4
         }
       ],
       "menu_actions": [
         {
           "parent_document": "App",
-          "name": "P6CVKZNW7YAPMDy",
+          "name": "K85cFQ10s0O6UZt",
           "icon": "SiGithub",
-          "action": "https://github.com/alfradev"
+          "action": "https://github.com/alfradev",
+          "__position__": 0,
+          "label": null
         },
         {
           "parent_document": "App",
-          "name": "N0VwFbXZ8HlQaA2",
+          "name": "eAFR80VPDxoXM0I",
           "icon": "SiX",
-          "action": "https://x.com/alfradev"
+          "action": "https://x.com/alfradev",
+          "__position__": 1,
+          "label": null
         },
         {
           "parent_document": "App",
-          "name": "xYJztTl2NtlNmUE",
+          "name": "T04d5EJ7g1Grc06",
           "icon": "SiYoutube",
-          "action": "https://www.youtube.com/@alfradev"
+          "action": "https://www.youtube.com/@alfradev",
+          "__position__": 2,
+          "label": null
         }
       ],
-      "theme": "{\"theme\":\"purple\",\"darkMode\":\"auto\",\"darkIntensity\":0,\"darkCustomColor\":\"#0a0a0a\",\"includeTitles\":true}",
-      "info": ""
+      "theme": "{\"theme\":\"purple\",\"darkMode\":\"auto\",\"darkIntensity\":0.95,\"darkCustomColor\":\"#0a0a0a\",\"includeTitles\":true}",
+      "translations": "{\"es\":{\"footer\":{\"value\":\"<div style=\\\"display: flex; flex-wrap: wrap; justify-content: space-between; padding: 40px 20px; gap: 30px;\\\">\\r\\n  <div style=\\\"flex: 1; min-width: 260px;\\\">\\r\\n\\r\\n    ### alfra.dev\\r\\n\\r\\n    Sitio personal de Alfredo Ramirez Diaz — desarrollador full-stack y creador de [Loopar](https://loopar.build).\\r\\n\\r\\n    ✉️ [hello@alfra.dev](mailto:hello@alfra.dev)\\r\\n  </div>\\r\\n\\r\\n  <div style=\\\"flex: 1; min-width: 200px;\\\">\\r\\n\\r\\n    ### Proyectos\\r\\n\\r\\n    * [Loopar](https://loopar.build)\\r\\n    * [Ren POS](https://github.com/alphabitech/renpos)\\r\\n    * [Todos los proyectos](/projects)\\r\\n  </div>\\r\\n\\r\\n  <div style=\\\"flex: 1; min-width: 200px;\\\">\\r\\n\\r\\n    ### Otros sitios\\r\\n\\r\\n    * [GitHub](https://github.com/alfradev)\\r\\n    * [X / Twitter](https://x.com/alfradev)\\r\\n    * [LinkedIn](https://www.linkedin.com/in/alfradev)\\r\\n    * [YouTube](https://www.youtube.com/@alfradev)\\r\\n  </div>\\r\\n</div>\",\"source\":\"67df0c05\",\"machine\":true},\"copyright\":{\"value\":\"<div style=\\\"text-align: center; padding: 20px; border-top: 1px solid rgba(128,128,128,0.3); font-size: 0.9em;\\\">\\r\\n  © 2026 **Alfredo Ramirez Diaz** · Creado con [Loopar](https://loopar.build)\\r\\n</div>\",\"source\":\"70a4b01d\",\"machine\":true}}}"
     },
     "Module:alfra": {
       "name": "alfra",
@@ -113,35 +132,26 @@
       "icon": "SquareTerminal",
       "in_sidebar": 1
     },
+    "Page Builder:Alfra About": {
+      "__root__": "/apps/alfra/modules/alfra/pages/alfra-about"
+    },
     "Entity:Menu Item": {
       "__app__": "loopar"
     },
     "Entity:Menu Action": {
       "__app__": "loopar"
     },
-    "Entity:Resources": {
-      "__app__": "loopar"
+    "Page Builder:Alfra Blog": {
+      "__root__": "/apps/alfra/modules/alfra/pages/alfra-blog"
     },
-    "Entity:Entity": {
-      "__app__": "loopar"
-    },
-    "Builder:Page Builder": {
-      "__app__": "loopar"
+    "Page Builder:Alfra Contact": {
+      "__root__": "/apps/alfra/modules/alfra/pages/alfra-contact"
     },
     "Page Builder:Alfra Home": {
       "__root__": "/apps/alfra/modules/alfra/pages/alfra-home"
     },
     "Page Builder:Alfra Projects": {
       "__root__": "/apps/alfra/modules/alfra/pages/alfra-projects"
-    },
-    "Page Builder:Alfra Blog": {
-      "__root__": "/apps/alfra/modules/alfra/pages/alfra-blog"
-    },
-    "Page Builder:Alfra About": {
-      "__root__": "/apps/alfra/modules/alfra/pages/alfra-about"
-    },
-    "Page Builder:Alfra Contact": {
-      "__root__": "/apps/alfra/modules/alfra/pages/alfra-contact"
     },
     "Entity:Role": {
       "__app__": "loopar"
@@ -171,7 +181,7 @@
       "author": "Alfredo Ramirez",
       "published": 1,
       "featured": 0,
-      "published_on": "2026-10-08",
+      "published_on": "2026-10-07",
       "reading_time": 1,
       "summary": "Why this site exists, why it runs on Loopar, and what I'll be writing about.",
       "description": "This is the first post on **alfra.dev**, and it's a small milestone: the site you're reading is a [Loopar](https://loopar.build) app — the open-source framework I've been building.\n\n## Why a personal site now\n\nFor a long time my work was spread across repositories, client sites and half-finished notes. I wanted one place that links it all together: the products I build, the client work running in production, and what I learn along the way.\n\n## Why build it with Loopar\n\nI could have used a static site generator. But dogfooding is the best test a framework can get. To publish this blog I added a generic **Post** entity to Loopar's core, so every Loopar site can now have a blog with the same collection element that already lists projects and services. If something felt clumsy while building this site, that's a bug I now get to fix.\n\n## What I'll write about\n\n- **Building a framework**: architecture decisions in Loopar — multi-tenancy, the designer, moving the data layer to Knex\n- **Shipping to real businesses**: what restaurants, contractors and cleaning companies actually need from software\n- **The path**: from Computer Engineering at UNITEC in Honduras, to PHP and ERPNext, to building my own tools in Boston\n\nIf any of that sounds useful, check back — or [say hello](/contact).\n",
@@ -179,7 +189,7 @@
       "tags": "Loopar, Meta",
       "canonical_url": ""
     },
-    "Entity:Project": {
+    "Entity:Portfolio Project": {
       "__app__": "loopar"
     },
     "Entity:Project Category": {
@@ -194,7 +204,7 @@
       "icon": "Briefcase",
       "description": ""
     },
-    "Project:BW Construction": {
+    "Portfolio Project:BW Construction": {
       "name": "BW Construction",
       "title": "BW Construction",
       "slug": "bw-construction",
@@ -207,13 +217,13 @@
       "description": "A marketing site for a construction company, built entirely with Loopar's page builder.\r\n\r\n* Services, reviews and contact pages managed from the desk — no developer needed for content changes\r\n* Contact messages land in the desk as records, ready to follow up\r\n* One of the first production sites running on Loopar, and the template I reuse for service businesses",
       "cover_image": "[{\"name\":\"cover-bw.svg\",\"type\":\"image\",\"src\":\"/assets/public/cover-bw.svg\"}]",
       "images": "[]",
-      "start_date": "2026-10-07",
-      "end_date": "2026-10-07",
+      "start_date": "2026-10-06",
+      "end_date": "2026-10-06",
       "client": "BW Construction",
       "external_url": "",
       "tags": "Loopar, Website, Construction"
     },
-    "Project:Fabulous Cleaning": {
+    "Portfolio Project:Fabulous Cleaning": {
       "name": "Fabulous Cleaning",
       "title": "Fabulous Cleaning",
       "slug": "fabulous-cleaning",
@@ -226,13 +236,13 @@
       "description": "Migrated a WordPress site off shared hosting and onto my own Loopar cloud — then made it more useful than the original.\r\n\r\n* **Service calculator**: the whole configuration (counters, options, multipliers, minimum charge) is served by the server, so pricing changes never require a deploy\r\n* The same calculator component powers the public site *and* the desk, so staff can quote a customer over the phone\r\n* Quotes are stored as structured snapshots, editable while the lead is still open",
       "cover_image": "[{\"name\":\"cover-fabulous.svg\",\"type\":\"image\",\"src\":\"/assets/public/cover-fabulous.svg\"}]",
       "images": "[]",
-      "start_date": "2026-10-07",
-      "end_date": "2026-10-07",
+      "start_date": "2026-10-06",
+      "end_date": "2026-10-06",
       "client": "Fabulous Cleaning — Lynn, MA",
       "external_url": "https://fabulouscleaning.boston",
       "tags": "Loopar, Migration, Calculator"
     },
-    "Project:Couple Hardwood Floors": {
+    "Portfolio Project:Couple Hardwood Floors": {
       "name": "Couple Hardwood Floors",
       "title": "Couple Hardwood Floors",
       "slug": "couple-hardwood-floors",
@@ -245,8 +255,8 @@
       "description": "Website and internal quoting tool for a hardwood flooring business.\n\n- **Quotes built from work lines by process** — install, sand, stain, repair — where works can depend on each other, so the flow is data, not code\n- Printable customer quotes with letterhead through Loopar print formats\n- Project gallery and services catalog driven by Loopar's generic collections\n",
       "cover_image": "[{\"name\":\"cover-couple.svg\",\"type\":\"image\",\"src\":\"/assets/public/cover-couple.svg\"}]",
       "images": "[]",
-      "start_date": "2026-10-09",
-      "end_date": "2026-10-09",
+      "start_date": "2026-10-08",
+      "end_date": "2026-10-08",
       "client": "Couple Hardwood Floors — Boston, MA",
       "external_url": "",
       "tags": "Loopar, Quoting, Print formats"
@@ -260,7 +270,7 @@
       "icon": "Package",
       "description": ""
     },
-    "Project:Ren POS": {
+    "Portfolio Project:Ren POS": {
       "name": "Ren POS",
       "title": "Ren POS",
       "slug": "ren-pos",
@@ -273,13 +283,13 @@
       "description": "A restaurant POS built as a Frappe app for **ERPNext v16**.\n\n- Visual floor plan, table status and reservations\n- Configurable kitchen flows and production stations, with a kitchen screen\n- Menus, options and combos, recipes\n- Roles with manager PIN, tips, split checks, card readers (Stripe Terminal) and cash register\n\nBuilt with Frappe & ERPNext on the backend and React + Vite + Tailwind on the frontend.\n",
       "cover_image": "[{\"name\":\"cover-ren.svg\",\"type\":\"image\",\"src\":\"/assets/public/cover-ren.svg\"}]",
       "images": "[]",
-      "start_date": "2026-10-09",
-      "end_date": "2026-10-09",
+      "start_date": "2026-10-08",
+      "end_date": "2026-10-08",
       "client": "",
       "external_url": "https://github.com/alphabitech/renpos",
       "tags": "Frappe, ERPNext, React, POS"
     },
-    "Project:Loopar": {
+    "Portfolio Project:Loopar": {
       "name": "Loopar",
       "title": "Loopar",
       "slug": "loopar",
@@ -292,19 +302,14 @@
       "description": "**Loopar** is the framework I wish I had when I started building business software. You define an entity — visually or in JSON — and Loopar generates the schema, the REST API, the forms, the list views and the controllers.\n\n- **Visual designer** for entities and pages, with full code access the moment you need it\n- **Single-core multi-tenancy**: many sites served by one process, each with its own database\n- **Multi-database** through Knex: MySQL, PostgreSQL and SQLite\n- **SSR** React + Vite + Tailwind frontend\n- Batteries included: auth and owner-based permissions, email, pluggable storage (Cloudinary), analytics, an OpenAI-compatible AI layer, and a SaaS control app with Stripe subscriptions\n\nLoopar is self-recursive — it's built with Loopar — and it's MIT licensed. This website is a Loopar app.\n",
       "cover_image": "[{\"name\":\"cover-loopar.svg\",\"type\":\"image\",\"src\":\"/assets/public/cover-loopar.svg\"}]",
       "images": "[]",
-      "start_date": "2026-10-09",
-      "end_date": "2026-10-09",
+      "start_date": "2026-10-08",
+      "end_date": "2026-10-08",
       "client": "",
       "external_url": "https://loopar.build",
       "tags": "Open source, Node.js, React, Framework"
     }
   },
   "postInstaller": {
-    "App:alfra": "link",
-    "Entity:Alfra About": "link",
-    "Entity:Alfra Blog": "link",
-    "Entity:Alfra Contact": "link",
-    "Entity:Alfra Home": "link",
-    "Entity:Alfra Projects": "link"
+    "App:alfra": "link"
   }
 }
